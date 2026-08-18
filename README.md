@@ -1,6 +1,6 @@
 # Docs App
 
-A Turso-docs-styled documentation & portfolio site: a public site (browse
+A documentation & portfolio site: a public site (browse
 projects by category, read docs, view project showcases, fuzzy full-text
 search) and an admin CMS (single-login, Supabase-backed) to manage all of
 it — including your own branding, theme, homepage text, and footer links.
